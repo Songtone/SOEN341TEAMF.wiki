@@ -1,4 +1,4 @@
-# Welcome to the SOEN341TEAMF wiki! #
+# Welcome to the SOEN 341 - TEAM F wiki! #
 
 ## TEAM MEMBERS ##
 
