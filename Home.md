@@ -11,6 +11,9 @@
 27875053 - Mohamad Ghalayini  
 27502303 - Siamak Samie  
 
+## BACKLOGS  
+
+[Product and Sprint Backlogs](https://github.com/Songtone/SOEN341TEAMF/projects/1?)  
 
 ## MEETINGS ##
 
