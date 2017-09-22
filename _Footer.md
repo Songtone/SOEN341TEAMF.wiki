@@ -1,1 +1,1 @@
-Delete this footer.
+![](https://users.encs.concordia.ca/~hamouda/logo.jpg)
