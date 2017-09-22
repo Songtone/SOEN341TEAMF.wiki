@@ -1,5 +1,5 @@
 # Welcome to the SOEN 341 - TEAM F wiki! #
-
+![](https://users.encs.concordia.ca/~hamouda/logo.jpg)
 ## TEAM MEMBERS ##
 
 40060118 - Arnav Bhardwaj **(Team Lead)**  
