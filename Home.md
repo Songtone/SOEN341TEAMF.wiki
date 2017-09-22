@@ -15,6 +15,10 @@
 
 [Product and Sprint Backlogs](https://github.com/Songtone/SOEN341TEAMF/projects/1?)  
 
+## IMPORTANT DOCUMENTS  
+
+[How to post an Ad](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Product%20Backlog/How%20to%20post%20an%20Ad)  
+
 ## MEETINGS ##
 
 [Sept15-Sprint1: Organization-Arnav](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept15%20-%20ORGANIZATION%20-%20Arnav.txt)  
