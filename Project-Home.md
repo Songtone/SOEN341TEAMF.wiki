@@ -15,6 +15,10 @@
 
 [Product and Sprint Backlogs](https://github.com/Songtone/SOEN341TEAMF/projects/1?)  
 
+## ASSIGNED WORK  
+
+[Sprint 1 Work Assigned](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Sprint%201%20Work%20Assigned)  
+
 ## IMPORTANT DOCUMENTS  
 
 [How to post an Ad](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Product%20Backlog/How%20to%20post%20an%20Ad)  
