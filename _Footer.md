@@ -1,1 +1,0 @@
-![](https://users.encs.concordia.ca/~hamouda/logo.jpg)
