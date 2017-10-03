@@ -29,3 +29,4 @@
 [Sept18-Sprint1: Features-Josh](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept18%20-%20FEATURES%20-%20Josh)  
 [Sept19-Sprint1: Git Hub Work Flow-Seb](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept19%20-%20GIT%20HUB%20WORK%20FLOW%20-%20Seb.txt)  
 [Sept20-Sprint1: Setup Environment-Arnav](https://github.com/Songtone/SOEN341TEAMF/blob/8f76cf0a08489c89fd51b44a4ccc09c31275c3fe/Project%20Management/Meetings/Sept%2020-Sprint1:%20Setup%20Environment-Arnav)  
+[Sept22-Sprint2: Feedback from TA, Start Sprint 2](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept%2022-Sprint%202)
