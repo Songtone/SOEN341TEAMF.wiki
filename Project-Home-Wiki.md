@@ -13,7 +13,7 @@
 
 ## TEAM WEBPAGE  
 
-<inset webpage address>  
+[inset webpage address]  
 
 ## BACKLOGS  
 
