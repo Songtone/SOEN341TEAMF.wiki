@@ -33,4 +33,4 @@
 [Sept25-Sprint2: Roles assigned](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept%2025-Sprint%202)  
 [Sept27-Sprint2: Scrum meeting, Individual Updates](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept%2027-Sprint%202)  
 [Sept29-Sprint2: Scrum meeting, reviewed Grading Sheet, Backlog, Labels](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Sept29-Sprint%202)  
-[Oct2-Sprint2: Scrum meeting, Updates, Sprint 2 ending plan](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Oct%202-Sprint%202)
+[Octo02-Sprint2: Scrum meeting, Updates, Sprint 2 ending plan](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Meetings/Oct%202-Sprint%202)
