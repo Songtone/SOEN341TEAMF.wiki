@@ -21,7 +21,7 @@
 
 ## ASSIGNED WORK  
 
-[Sprint 1 Work Assigned](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Sprint%201%20Work%20Assigned)  
+[Sprint 1 Work Assigned](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Milestone%201%20Materials/Sprint%201%20Work%20Assigned)  
 
 ## IMPORTANT DOCUMENTS  
 
