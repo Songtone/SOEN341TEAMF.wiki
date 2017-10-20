@@ -58,3 +58,13 @@ $ git checkout master
 $ git pull  
 $ git checkout branch  
 $ git merge master  
+
+### Sept 20  
+Note: Everyone was here  
+Duration : 2 hrs  
+-Reviewd product backlog  
+-Setup github accounts  
+-organized github repos  
+-divided tasks to accomplish   
+-setup IDEs, Framwork connected to it  
+-revied tutorial material for meteor  
