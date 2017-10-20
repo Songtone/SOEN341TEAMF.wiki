@@ -181,3 +181,92 @@ Address bugs
 Task divisions  
 Resolve conflics for merge requests  
 Merge all pull requests  
+
+### Oct 6  
+
+Move docs to wiki  
+Edit posts  
+Step back, let others work  
+Siamak -> Need to work on GIT, not C9  
+One meeting wiki page  
+Reviews - Look at code  
+Fix styling  
+New algorithms  
+More discussions on issues (+Review)  
+Folder structure  
+Acceptance criteria  
+Story points  
+Business values  
+Do it all on github  
+Choose couple features and add more  
+
+### Oct 8  
+
+Attendees: ALL  
+Time: 4:00pm-5:00pm  
+Type: Scrum meeting  
+
+Planning sprint 3 and task divisions  
+Label Sub-features  
+Nick+Arnav -> Cont. Integration  
+Ooh -> Need to try on C9 -> Siamak  
+Mario -> Profile Page -> Name, Picture, commit today  
+Close both pull  
+Make Mairo issues  
+Mario -> do small commits  
+
+### Oct 10  
+
+Attendees: ALL  
+Time: 9:30pm-1:40am  (4 hours)  
+Type: Scrum meeting    
+
+Story points  
+Input forms for profile    
+Mohamad -> Push V1, Dynamic form  
+Mario -> Send HTML + Help with CSS  
+Story points 8, 13, 20  
+Push username showing in card  
+Push dynamic forms  
+Darrin fix conflicts  
+Look into Login Permission status  
+Sprint 3 division of tasks  
+
+### Oct 12  
+
+General Ad Page  
+General Profile Page  
+Siamak + Moh. Database access from cards  
+Nick -> delete/change color  
+Client -> server  
+Add acceptance tests  
+
+### Oct 15  
+
+Profile permissions  
+Add tests to issues  
+Add a few tests  
+Darrin -> List of likes  
+List of wants  
+Powerpoint  
+Siamak -> Help run locally  
+Mario done by Thursday  
+
+### Oct 17
+
+Focus on Specs  
+Close issues  
+Who needs help.  
+Assign more reviewers  
+add more comments.  
+Make sure comments have more sustenance  
+
+### Oct 19
+
+Team coordination  
+Making powerpoint presentation  
+Collaborating on tasks  
+Refining objectives  
+Final merges  
+Close issues  
+
