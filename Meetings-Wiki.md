@@ -126,3 +126,13 @@ Story descriptions -> add breakdown (in issues, using tags)
 Put “hours” in issues to better time our work.  
 Put deadlines!  
 Delete branches!  
+
+### Sept 29  
+Duration: 3:25-5:00pm  
+Attendence: All there   
+
+Major Disscussion topics:   
+-Review previous Grading sheet, Github Overview  
+-Review features for sprint backlog and product backlog.  
+-organize labels and make sure everyone knows deadline wednesday.  
+
