@@ -136,3 +136,48 @@ Major Disscussion topics:
 -Review features for sprint backlog and product backlog.  
 -organize labels and make sure everyone knows deadline wednesday.  
 
+### Oct 2  
+Attendees: ALL  
+Time: 9:35pm-9:55pm  
+
+Type: Scrum meeting  
+
+Meeting Notes:  
+
+Plan Sprint 3  
+Task division  
+Label and link all sub-features  
+Nick + Arnav -> Continuous Integration  
+Moh -> Bug -> Need to try your code on C9 -> Samie  
+Mario -> preliminary Profile page, include Name, Skill list, profile picture  
+Arnav close both Pull Requests by resolving branch conflicts  
+
+### Oct 3  
+Attendees: ALL  
+Time: 9:30pm-1:40am. (~4 hours)  
+Type: Scrum meeting and Development Session  
+
+Meeting Notes:  
+Add story points  
+Input forms for profile  
+Moh -> Push dynamic forms  
+Mario -> send html and help with CSS  
+Push Dynamic Forms  
+Push Username showing in card  
+Darrin -> fix conflicts  
+Look into login permission status  
+Sprint 3 division of tasks  
+
+### Oct 4  
+Attendees: ALL  
+Time: 7:15pm-10:30pm  
+Type: Scrum meeting and Development Session  
+
+Meeting Notes:  
+Check we are meeting all requirements for sprint 2  
+Close all issues for Sprint 2  
+Plan Sprint 3  
+Address bugs  
+Task divisions  
+Resolve conflics for merge requests  
+Merge all pull requests  
