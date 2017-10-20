@@ -16,4 +16,22 @@ Discussed:
 -Research the types of framework to use for this project.  
 -Overview of the DBMS 2 tire Arcitecture for implementing the web app  
 -Learn Github / familarize with Scrum development stages (if nessesary).  
+
+### Sept 18
+Note: Everyone was here, expect the new people added to group.
+Meeting duration: 2 hrs
+
+FEATURES:
+-Register/Sign In
+-Search Bar (Search Field, Type of Transaction, Geographical Area)
+-Navigation Buttons (Home, Categories, Profile)
+-Featured Items for Sale
+-Main Categories
+  -Sub Categories
+Implemtintaton decisions:
+Software Arictecture : 3-tire DBMS 
+Web App Framework: Meteor
+Frontend programing- HTML5, CSS and some JS
+Middle layer programing- JS
+Backend programing- MongoDB
 -Research Kijiji to learn basic features of the site.
