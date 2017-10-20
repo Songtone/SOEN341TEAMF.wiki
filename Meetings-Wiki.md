@@ -103,3 +103,26 @@ created a initial sprint 2 to do list
 disscused features / maker profile contents  
 -check out the two websites and study the features.  
 -search by name , skill , tools...  
+
+### Sept 25
+2hrs long  
+
+Roles assigned under issues   
+groups assigned  
+discussed and designed the specific wireframes  
+created a plan to complete the tasks  
+Discussed the skype meeting if not avalible in person.  
+
+### Sept 27  
+Meeting Sept 27, 2017 20:30-21:20  
+
+Nick, Seb —> Pull Requests  
+Siamak, Arnav -> Folders - > Pages, templates  
+Git Ignore  
+Siamak -> Show Moh, Darrin -> What to do code-wise.  
+Seb, Nick -> Push -> Arnav Review -> to GIT.  
+Darrin -> send -> search bar task.  
+Story descriptions -> add breakdown (in issues, using tags)  
+Put “hours” in issues to better time our work.  
+Put deadlines!  
+Delete branches!  
