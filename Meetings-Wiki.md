@@ -5,6 +5,7 @@
 ### Sept 15
 Note: Everyone was here!(Except for Li Sun)  
 Meeting duration: 1 hr 30 mins  
+
 Discussed:  
 -What kind of framework we are using:
   - Front end and backend componenets  
@@ -20,6 +21,7 @@ Discussed:
 ### Sept 18
 Note: Everyone was here, expect the new people added to group.  
 Meeting duration: 2 hrs  
+
 FEATURES:  
 -Register/Sign In  
 -Search Bar (Search Field, Type of Transaction, Geographical Area)  
@@ -27,6 +29,7 @@ FEATURES:
 -Featured Items for Sale  
 -Main Categories
   -Sub Categories  
+
 Implemtintaton decisions:  
 Software Arictecture : 3-tire DBMS   
 Web App Framework: Meteor  
@@ -39,6 +42,7 @@ Backend programing- MongoDB
 $ git clone (copy clone from github)  
 $ cd (into file)  
 $ git checkout -b (name) creates a branch named name  
+
 Modify files  
 $ git add .  
 $ git commit -am “message”  
@@ -47,12 +51,14 @@ Got to github
 Create pull request  
 When you push, go to pull request to add people to review it  
 If good you merge into master branch  
+
 Odd cases:   
 $ git status  
 $ git add .  
 $git commit -m “message”  
 $git push  
 If upstream message, copy it and paste and run.  
+
 To update branch:  
 $ git checkout master  
 $ git pull  
@@ -62,6 +68,7 @@ $ git merge master
 ### Sept 20  
 Note: Everyone was here  
 Duration : 2 hrs  
+
 -Reviewd product backlog  
 -Setup github accounts  
 -organized github repos  
@@ -84,7 +91,6 @@ Feedback from TA: improvements goals
 - meet next week to disscuss further sprint 2 deliverables.  
 
 Group meeting:  
-
 Theme is still Kijiji (buy/sell)  
 
 Title: MakerHub (mHUB)  
