@@ -76,6 +76,8 @@ Duration : 2 hrs
 -setup IDEs, Framwork connected to it  
 -revied tutorial material for meteor  
 
+## Sprint 2
+
 ### Sept 22  
 Meeting with TA:  
 - explained project goals  
@@ -182,6 +184,8 @@ Task divisions
 Resolve conflics for merge requests  
 Merge all pull requests  
 
+## Sprint 3
+
 ### Oct 6  
 
 Move docs to wiki  
@@ -269,4 +273,3 @@ Collaborating on tasks
 Refining objectives  
 Final merges  
 Close issues  
-
