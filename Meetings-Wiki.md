@@ -11,8 +11,8 @@ Discussed:
 -Programing laguages we could implement (tentative for now):
   - MYSQL, javascript
 -How the web application is going to work:
-  - 2 tire architecture components we can use    
-Tasks to complete before next meeting:  
+  - 2 tire architecture components we can use  
+-Tasks to complete before next meeting:  
 -Research the types of framework to use for this project.  
 -Overview of the DBMS 2 tire Arcitecture for implementing the web app  
 -Learn Github / familarize with Scrum development stages (if nessesary).  
