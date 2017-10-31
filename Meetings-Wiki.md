@@ -273,3 +273,52 @@ Collaborating on tasks
 Refining objectives  
 Final merges  
 Close issues  
+
+### Oct 22
+
+Reviews - Look at code  
+Fix styling  
+New algorithms  
+Refining objectives  
+Final merges  
+Close issues  
+
+### Oct 25
+
+Address bugs  
+Task divisions  
+Resolve conflics for merge requests  
+Merge all pull requests  
+Discussed and designed the specific wireframes  
+created a plan to complete the tasks  
+Discussed the skype meeting if not avalible in person.  
+
+### Oct 27  
+
+CSS reworking  
+Acceptance testing  
+Code quality  
+New issues  
+Layout  
+Wireframing  
+Ideation  
+Ask to Delete  
+Assign Arnav new branch  
+Burndown Chart  
+
+### Oct 29  
+
+Burndown chart   
+Testing cases   
+Close both pull    
+Make Mairo issues    
+Story points    
+Business values    
+Do it all on github   
+
+### Oct 30  
+
+Burndown chart   
+Sprint 4 - Main Features  
+Sprint 5 - Wrap-Up  
+Sprint 6 - Metrics, No new features  
