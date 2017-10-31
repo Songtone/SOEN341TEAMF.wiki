@@ -290,6 +290,8 @@ Refining objectives
 Final merges  
 Close issues  
 
+## Sprint 4
+
 ### Oct 22
 
 Attendees: ALL  
@@ -359,4 +361,4 @@ Sprint 4 - Main Features
 Sprint 5 - Wrap-Up  
 Sprint 6 - Metrics, No new features  
 
-## Sprint 4
+## Sprint 5
