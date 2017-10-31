@@ -238,6 +238,10 @@ Sprint 3 division of tasks
 
 ### Oct 12  
 
+Attendees: ALL  
+Time: 8:00pm-9:00pm  
+Type: Scrum meeting  
+
 General Ad Page  
 General Profile Page  
 Siamak + Moh. Database access from cards  
@@ -246,6 +250,10 @@ Client -> server
 Add acceptance tests  
 
 ### Oct 15  
+
+Attendees: ALL  
+Time: 3:10pm-3:30pm  
+Type: Scrum meeting  
 
 Profile permissions  
 Add tests to issues  
@@ -258,6 +266,10 @@ Mario done by Thursday
 
 ### Oct 17
 
+Attendees: ALL  
+Time: 7:15pm-8:00pm  
+Type: Scrum meeting  
+
 Focus on Specs  
 Close issues  
 Who needs help.  
@@ -266,6 +278,10 @@ add more comments.
 Make sure comments have more sustenance  
 
 ### Oct 19
+
+Attendees: ALL  
+Time: 4:00pm-4:20pm  
+Type: Scrum meeting  
 
 Team coordination  
 Making powerpoint presentation  
@@ -276,6 +292,10 @@ Close issues
 
 ### Oct 22
 
+Attendees: ALL  
+Time: 10:15pm-12:00am  
+Type: Scrum meeting  
+
 Reviews - Look at code  
 Fix styling  
 New algorithms  
@@ -284,6 +304,10 @@ Final merges
 Close issues  
 
 ### Oct 25
+
+Attendees: ALL  
+Time: 9:50pm-11:00pm  
+Type: Scrum meeting  
 
 Address bugs  
 Task divisions  
@@ -294,6 +318,10 @@ created a plan to complete the tasks
 Discussed the skype meeting if not avalible in person.  
 
 ### Oct 27  
+
+Attendees: ALL  
+Time: 8:00pm-9:15pm  
+Type: Scrum meeting  
 
 CSS reworking  
 Acceptance testing  
@@ -308,6 +336,10 @@ Burndown Chart
 
 ### Oct 29  
 
+Attendees: ALL  
+Time: 4:00pm-5:00pm  
+Type: Scrum meeting  
+
 Burndown chart   
 Testing cases   
 Close both pull    
@@ -317,6 +349,10 @@ Business values
 Do it all on github   
 
 ### Oct 30  
+
+Attendees: ALL  
+Time: 10:00pm-11:50pm  
+Type: Scrum meeting  
 
 Burndown chart   
 Sprint 4 - Main Features  
