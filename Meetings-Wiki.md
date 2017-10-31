@@ -358,3 +358,5 @@ Burndown chart
 Sprint 4 - Main Features  
 Sprint 5 - Wrap-Up  
 Sprint 6 - Metrics, No new features  
+
+## Sprint 4
