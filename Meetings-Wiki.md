@@ -345,7 +345,7 @@ Type: Scrum meeting
 Burndown chart   
 Testing cases   
 Close both pull    
-Make Mairo issues    
+Make Mario issues    
 Story points    
 Business values    
 Do it all on github   
@@ -360,6 +360,29 @@ Burndown chart
 Sprint 4 - Main Features  
 Sprint 5 - Wrap-Up  
 Sprint 6 - Metrics, No new features  
+
+### Nov 1  
+
+Attendees: ALL  
+Time: 9:15-11:45pm  
+Type: Scrum meeting  
+
+Finalizing Burndown chart   
+Who still have work to get done  
+Low commits  
+Reviewing Pull requests  
+Resolving bug where data was not visible  
+Overall Sprint Analysis   
+
+### Nov 2  
+
+Attendees: ALL  
+Time: 9:00pm-10:30pm  
+Type: Scrum meeting  
+
+Closing last issues  
+Ensuring each issue and pull request is properly Referenced  
+Sprint 5 Discussion   
 
 ## Sprint 5
 
