@@ -27,6 +27,16 @@
 
 * Camel casing was used extensively throughout the project in order to follow proper programming practice.
 
+* Routing should all be done in routes page. If you want to route something on an event in it's own js file, use flowrouter. go to specifiy new link and then complete route in routes.js. All blaze layouts renders should be done in the same place.
+
+* All Templates should have its own page and be put in the templates folder.
+
+* All events triggered at a specific page should be handled in that page's own js file. ex: all events that occur in the post template should be in post.js. All these js files should be placed in a js folder inside of client. (This is not currently the case for some of the code and it should be fixed).
+
+* Every template should have its own css file. Also not currently the case but it should be.
+
+* All new collections need to be specified in the collections.js file inside of the lib folder.
+
 ## ARCHITECTURE 
 
 * The software architecture pattern of Model-View-Controller(MVC) was followed in order to improve code reuse.
