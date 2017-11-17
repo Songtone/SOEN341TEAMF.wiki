@@ -37,7 +37,7 @@
 
 ## ISSUE FORMAT 
 
-* issue #60
+* issue [#60](https://github.com/Songtone/SOEN341TEAMF/issues/60)
 
 ## IMPORTANT DOCUMENTS  
 
