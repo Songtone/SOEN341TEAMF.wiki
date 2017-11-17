@@ -421,35 +421,30 @@ Attendees: ALL
 Time: 8:00pm-9:15pm  
 Type: Scrum meeting  
 
+Flow Diagram discussion  
 CSS reworking  
 Acceptance testing  
 Code quality  
-New issues  
-Layout  
-Wireframing  
 Ideation  
-Ask to Delete  
-Assign Arnav new branch  
-Burndown Chart  
+Assign Siamak old branch  
+Burndown Chart recap  
 
-### Oct 29  
+### Nov 10  
 
 Attendees: ALL  
-Time: 4:00pm-5:00pm  
+Time: 3:30pm-5:00pm  
 Type: Scrum meeting  
 
-Burndown chart   
-Testing cases   
-Close both pull    
-Make Mario issues    
-Story points    
-Business values    
-Do it all on github   
+Architecture discussion   
+Testing cases, Understand! Get it!   
+Close bug issues     
+Mario needs commits    
+Story point re-evaluation      
 
-### Oct 30  
+### Nov 14  
 
 Attendees: ALL  
-Time: 10:00pm-11:50pm  
+Time: 9:00pm-11:50pm  
 Type: Scrum meeting  
 
 Burndown chart   
@@ -457,28 +452,20 @@ Sprint 4 - Main Features
 Sprint 5 - Wrap-Up  
 Sprint 6 - Metrics, No new features  
 
-### Nov 1  
+### Nov 16  
 
 Attendees: ALL  
 Time: 9:15-11:45pm  
 Type: Scrum meeting  
 
-Finalizing Burndown chart   
-Who still have work to get done  
-Low commits  
-Reviewing Pull requests  
-Resolving bug where data was not visible  
+Finalizing Burndown chart for sprint 4   
+Flow diagram for website
+Who still has work to get done  
+Team help session
 Overall Sprint Analysis   
-
-### Nov 2  
-
-Attendees: ALL  
-Time: 9:00pm-10:30pm  
-Type: Scrum meeting  
-
 Closing last issues  
 Ensuring each issue and pull request is properly Referenced  
-Sprint 5 Discussion   
+Sprint 6 Discussion  
 
 ## Sprint 6
 
