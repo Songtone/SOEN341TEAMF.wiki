@@ -21,10 +21,11 @@
 
 ## CODING STYLE  
 
-Mario, place your text here. No big sentences. Bullet points best.
-* ex1
-* ex2
-* ex3
+* The single responsibility principle was used, meaning that every class within the project has responsibility over one functionality. This was used to ensure the maintainability of the code, making it more modular and efficient.
+
+* The principle of code reuse was utilized throughout the project, previous or existing code was used upon which changes were made to meet the requirements of the task to be fulfilled. 
+
+* Camel casing was used extensively throughout the project in order to follow proper programming practice.
 
 ## ARCHITECTURE 
 
