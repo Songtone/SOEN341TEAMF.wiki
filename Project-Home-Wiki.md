@@ -37,10 +37,7 @@
 
 ## ISSUE FORMAT 
 
-Mario, place your text here. No big sentences. Bullet points best.
-* ex1
-* ex2
-* ex3
+* issue #60
 
 ## IMPORTANT DOCUMENTS  
 
