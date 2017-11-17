@@ -29,10 +29,9 @@
 
 ## ARCHITECTURE 
 
-Mario, place your text here. No big sentences. Bullet points best.
-* ex1
-* ex2
-* ex3
+* The software architecture pattern of Model-View-Controller(MVC) was followed in order to improve code reuse.
+* The software architecture code quality guidelines of functionality, extensibility, maintainability and efficiency were followed.
+* issue #136
 
 ## ISSUE FORMAT 
 
