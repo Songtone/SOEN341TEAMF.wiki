@@ -33,6 +33,13 @@ Mario, place your text here. No big sentences. Bullet points best.
 * ex2
 * ex3
 
+## ISSUE FORMAT 
+
+Mario, place your text here. No big sentences. Bullet points best.
+* ex1
+* ex2
+* ex3
+
 ## IMPORTANT DOCUMENTS  
 
 [How to post an Ad](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Product%20Backlog/How%20to%20post%20an%20Ad)  
