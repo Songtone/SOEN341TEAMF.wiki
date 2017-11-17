@@ -33,7 +33,7 @@
 
 * The software architecture code quality guidelines of functionality, extensibility, maintainability and efficiency were followed.
 
-* issue [#136](#136)
+* issue [#136](https://github.com/Songtone/SOEN341TEAMF/issues/136)
 
 ## ISSUE FORMAT 
 
