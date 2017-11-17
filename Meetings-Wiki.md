@@ -386,7 +386,99 @@ Sprint 5 Discussion
 
 ## Sprint 5
 
--  
+### Nov 3
+
+Attendees: ALL  
+Time: 3:30pm-4:30pm  
+Type: Scrum meeting  
+
+Select Tasks  
+Divide Tasks  
+Reviews - Look at code  
+Coding style!  
+New algorithms to implement  
+Refining objectives!  
+Lets be involved more in the first week of sprint  
+Introspection and Review  
+
+### Nov 6
+
+Attendees: ALL  
+Time: 9:50pm-11:00pm  
+Type: Scrum meeting  
+
+Address bugs  
+Task division and help  
+Resolve past conflicts for merge requests  
+Discussed and designed the specific wireframes  
+created a plan to complete the tasks  
+Discussed the skype meeting if not available in person.  
+Determine coding standards
+
+### Nov 8 
+
+Attendees: ALL  
+Time: 8:00pm-9:15pm  
+Type: Scrum meeting  
+
+CSS reworking  
+Acceptance testing  
+Code quality  
+New issues  
+Layout  
+Wireframing  
+Ideation  
+Ask to Delete  
+Assign Arnav new branch  
+Burndown Chart  
+
+### Oct 29  
+
+Attendees: ALL  
+Time: 4:00pm-5:00pm  
+Type: Scrum meeting  
+
+Burndown chart   
+Testing cases   
+Close both pull    
+Make Mario issues    
+Story points    
+Business values    
+Do it all on github   
+
+### Oct 30  
+
+Attendees: ALL  
+Time: 10:00pm-11:50pm  
+Type: Scrum meeting  
+
+Burndown chart   
+Sprint 4 - Main Features  
+Sprint 5 - Wrap-Up  
+Sprint 6 - Metrics, No new features  
+
+### Nov 1  
+
+Attendees: ALL  
+Time: 9:15-11:45pm  
+Type: Scrum meeting  
+
+Finalizing Burndown chart   
+Who still have work to get done  
+Low commits  
+Reviewing Pull requests  
+Resolving bug where data was not visible  
+Overall Sprint Analysis   
+
+### Nov 2  
+
+Attendees: ALL  
+Time: 9:00pm-10:30pm  
+Type: Scrum meeting  
+
+Closing last issues  
+Ensuring each issue and pull request is properly Referenced  
+Sprint 5 Discussion   
 
 ## Sprint 6
 
