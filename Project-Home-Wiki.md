@@ -37,7 +37,7 @@
 
 * All new collections need to be specified in the collections.js file inside of the lib folder.
 
-*issue[#125](https://github.com/Songtone/SOEN341TEAMF/issues/125)
+*issue [#125](https://github.com/Songtone/SOEN341TEAMF/issues/125)
 
 ## ARCHITECTURE 
 
