@@ -37,9 +37,17 @@
 
 * All new collections need to be specified in the collections.js file inside of the lib folder.
 
+*issue[#125](https://github.com/Songtone/SOEN341TEAMF/issues/125)
+
 ## ARCHITECTURE 
 
 * The software architecture pattern of Model-View-Controller(MVC) was followed in order to improve code reuse.
+
+* Model: Control the data, logic, and different rules for our software application.
+
+* View: The type of output information for the logged in user
+
+* Controller: Responsible for collecting the input from the user. 
 
 * The software architecture code quality guidelines of functionality, extensibility, maintainability and efficiency were followed.
 
