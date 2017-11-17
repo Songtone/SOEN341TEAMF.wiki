@@ -19,9 +19,12 @@
 
 [Product and Sprint Backlogs](https://github.com/Songtone/SOEN341TEAMF/projects/1?)  
 
-## ASSIGNED WORK  
+## CODING STYLE  
 
-[Sprint 1 Work Assigned](https://github.com/Songtone/SOEN341TEAMF/blob/master/Project%20Management/Milestone%201%20Materials/Sprint%201%20Work%20Assigned)  
+Mario, place your text here. No big sentences. Bullet points best.
+* ex1
+* ex2
+* ex3
 
 ## IMPORTANT DOCUMENTS  
 
