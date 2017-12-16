@@ -1,4 +1,4 @@
-# Welcome to the SOEN 341 - TEAM F wiki! #
+# Welcome to MakerHub! #
 
 ## TEAM MEMBERS ##
 
